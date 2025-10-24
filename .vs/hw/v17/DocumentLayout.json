@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus TUF\\source\\repos\\hw\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D91DE2-3CB2-4B67-82F4-21744FD8E8B1}|hw\\hw.csproj|c:\\users\\asus tuf\\source\\repos\\hw\\hw\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D91DE2-3CB2-4B67-82F4-21744FD8E8B1}|hw\\hw.csproj|solutionrelative:hw\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D91DE2-3CB2-4B67-82F4-21744FD8E8B1}|hw\\hw.csproj|c:\\users\\asus tuf\\source\\repos\\hw\\hw\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D91DE2-3CB2-4B67-82F4-21744FD8E8B1}|hw\\hw.csproj|solutionrelative:hw\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D91DE2-3CB2-4B67-82F4-21744FD8E8B1}|hw\\hw.csproj|c:\\users\\asus tuf\\source\\repos\\hw\\hw\\class2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D91DE2-3CB2-4B67-82F4-21744FD8E8B1}|hw\\hw.csproj|solutionrelative:hw\\class2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class2.cs",
+              "DocumentMoniker": "C:\\Users\\Asus TUF\\source\\repos\\hw\\hw\\Class2.cs",
+              "RelativeDocumentMoniker": "hw\\Class2.cs",
+              "ToolTip": "C:\\Users\\Asus TUF\\source\\repos\\hw\\hw\\Class2.cs",
+              "RelativeToolTip": "hw\\Class2.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T16:02:39.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Asus TUF\\source\\repos\\hw\\hw\\Class1.cs",
+              "RelativeDocumentMoniker": "hw\\Class1.cs",
+              "ToolTip": "C:\\Users\\Asus TUF\\source\\repos\\hw\\hw\\Class1.cs",
+              "RelativeToolTip": "hw\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T16:02:27.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus TUF\\source\\repos\\hw\\hw\\Program.cs",
+              "RelativeDocumentMoniker": "hw\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus TUF\\source\\repos\\hw\\hw\\Program.cs",
+              "RelativeToolTip": "hw\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:59:06.806Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
